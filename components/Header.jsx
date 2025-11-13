@@ -1,14 +1,12 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { useAuth } from '../contexts/AuthContext.jsx';
-import { useApi } from '../contexts/ApiContext.jsx';
 import { ChevronDown, User, LogOut, Search, X } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import logoUrl from '../assets/logo.svg';
 
 const Header = () => {
   const { user, logout, updateAvatar } = useAuth();
-  const api = useApi();
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [profileOpen, setProfileOpen] = useState(false);
   const [uploading, setUploading] = useState(false);

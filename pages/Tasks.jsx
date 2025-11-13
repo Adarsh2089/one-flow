@@ -1,7 +1,6 @@
 import React, { useState, useRef, useEffect, useLayoutEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { useData } from '../contexts/DataContext.jsx';
-import { useApi } from '../contexts/ApiContext.jsx';
 import { MoreHorizontal, ChevronDown, Filter, Plus, X, Calendar, User as UserIcon, Tag, Clock } from 'lucide-react';
 
 const TaskCard = ({ task, users, onDragStart, onEdit, onAssign }) => {

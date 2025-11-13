@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useData } from '../contexts/DataContext.jsx';
-import { useApi } from '../contexts/ApiContext.jsx';
 import { DollarSign, FileText, ShoppingCart, Receipt } from 'lucide-react';
 import Tasks from './Tasks.jsx';
 import NotFound from './NotFound.jsx';
@@ -20,7 +19,6 @@ const ProjectDetail = () => {
   const { projectId } = useParams();
   const navigate = useNavigate();
   const { getProjectById, removeProject } = useData();
-  const api = useApi();
   const [activeTab, setActiveTab] = useState('Tasks');
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [summary, setSummary] = useState(null);
